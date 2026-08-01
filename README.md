@@ -1,6 +1,16 @@
 # FT2232H Breakout Board with Level Shifting
 
+![Assembled Board](assembled.jpg)
+
 This is a custom-designed FT2232H breakout board featuring onboard logic level shifting and selectable target voltage support (1.8V, 2.5V, 3.3V, and 5V). It also includes a dedicated hardware switch to easily isolate the chip clip from the target device without needing to physically disconnect it.
+
+## Hardware Design
+
+### Schematic
+![Schematic](Schematic.png)
+
+### PCB Layout
+![PCB Layout](PCB.png)
 
 ## Bill of Materials (BOM)
 
