@@ -2,7 +2,7 @@
 
 ![Assembled Board](assembled.jpg)
 
-This is a custom-designed FT2232H breakout board featuring onboard logic level shifting and selectable target voltage support (1.8V, 2.5V, 3.3V, and 5V). It also includes a dedicated hardware switch to easily isolate the chip clip from the target device without needing to physically disconnect it.
+This is a custom-designed FT2232H breakout board featuring onboard logic level shifting and selectable target voltage support (1.8V, 2.5V, 3.3V, and 5V). It also includes a dedicated hardware switch to easily isolate the chip clip from the target device without needing to physically disconnect it. Two sets of 4.7k Ohm pull up resistors to the variable voltage rail are available for I2C on both channels, toggleable via DIP switch.
 
 ## Hardware Design
 
@@ -50,32 +50,32 @@ This is a custom-designed FT2232H breakout board featuring onboard logic level s
 ### Passive Components
 
 #### Capacitors
+
 | Reference | Qty | Value | Footprint |
 | :--- | :---: | :--- | :--- |
-| **C1-C6** | 6 | 1uF | `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder` |
-| **C7, C32** | 2 | 10nF | `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder` |
-| **C8** | 1 | 100nF | `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder` |
-| **C9** | 1 | 2.2nF | `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder` |
-| **C10-C13, C16, C18-C20, C23, C26-C29, C31** | 14 | 0.1uF | `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder` |
-| **C14, C15** | 2 | 10pF | `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder` |
-| **C17, C21-C25, C30, C33** | 7 | 4.7uF | `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder` |
+| **C1-C6** | 6 | 1 µF | `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder` |
+| **C7, C32** | 2 | 10 nF | `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder` |
+| **C8, C10-C13, C16, C18-C20, C23, C26-C29, C31** | 15 | 100 nF | `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder` |
+| **C9** | 1 | 2.2 nF | `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder` |
+| **C14, C15** | 2 | 10 pF | `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder` |
+| **C17, C21-C25, C30, C33** | 7 | 4.7 µF | `Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder` |
 
 #### Resistors
 | Reference | Qty | Value | Footprint |
 | :--- | :---: | :--- | :--- |
-| **R1** | 1 | 2.2k | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
-| **R2, R3** | 2 | 5.1k | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
-| **R4** | 1 | 12k/1% | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
-| **R5** | 1 | 1M | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
-| **R6-R8** | 3 | 10k | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
-| **R9** | 1 | 2k | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
-| **R10** | 1 | 1k | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
-| **R11-R14** | 4 | 4.7k | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
+| **R1** | 1 | 2.2 kΩ | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
+| **R2, R3** | 2 | 5.1 kΩ | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
+| **R4** | 1 | 12 kΩ (1%) | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
+| **R5** | 1 | 1 MΩ | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
+| **R6-R8** | 3 | 10 kΩ | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
+| **R9** | 1 | 2 kΩ | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
+| **R10** | 1 | 1 kΩ | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
+| **R11-R14** | 4 | 4.7 kΩ | `Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder` |
 
-#### Inductors
+#### Inductors / Ferrite Beads
 | Reference | Qty | Value | Footprint |
 | :--- | :---: | :--- | :--- |
-| **L1, L2, L3** | 3 | 600R/0.5A | `Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder` |
+| **L1, L2, L3** | 3 | 600 Ω / 0.5 A | `Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder` |
 
 ### Crystals & Diodes
 
